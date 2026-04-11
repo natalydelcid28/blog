@@ -62,7 +62,7 @@
       #comments .reply-form { margin: 8px 0 8px 0; }
       #comments .empty { color: #666; font-style: italic; }
     </style>
-    <h3>thoughts:</h3>
+    <h3>thoughts?</h3>
     <form class="new">
       <input type="text" name="name" placeholder="Nickname (optional)" maxlength="60" />
       <textarea name="text" placeholder="Comment" required maxlength="2000"></textarea>
