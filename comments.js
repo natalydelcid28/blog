@@ -1,15 +1,16 @@
 (function () {
   const API = 'https://blog-comments.ndelcid.workers.dev';
-  const container = document.getElementById('comments');
-  if (!container) return;
-  const page = container.dataset.page;
-  if (!page) return;
 
   const qs = new URLSearchParams(location.search);
   if (qs.get('admin')) {
     localStorage.setItem('blog-admin-key', qs.get('admin'));
   }
   const adminKey = localStorage.getItem('blog-admin-key') || '';
+
+  const container = document.getElementById('comments');
+  if (!container) return;
+  const page = container.dataset.page;
+  if (!page) return;
 
   container.innerHTML = `
     <style>
